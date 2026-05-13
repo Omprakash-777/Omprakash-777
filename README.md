@@ -1,29 +1,153 @@
 ![MasterHead](Banner%20(Website).png)
-<h1 align="center">Hi <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="30">, I'm Om Prakash Mehta</h1>
-<h3 align="center">A passionate Web Developer</h3>
-<h3 align="right"><img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="250"></h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=omprakash-777&label=Profile%20views&color=0e75b6&style=flat" alt="omprakash-777" /> </p>
+<h1 align="center">
+  Hi 
+  <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="35">
+  I'm Om Prakash Mehta
+</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=omprakash-777" alt="omprakash-777" /></a> </p>
+<h3 align="center">
+💻 Web Developer • C++, Java & DSA Enthusiast • Problem Solver 🚀
+</h3>
 
-- <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/4b38a8c7-dd8d-4199-9eec-cb4ac20414d6" width="30">&nbsp; I’m currently learning **react, Dsa(Java)**
+<div align="center">
 
-<!-- - 👨‍💻 All of my projects are available at [omp-portfolio.netlify.app](omp-portfolio.netlify.app) -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Web+Developer+💻;Cpp+%26+DSA+Learner+☕;Open+Source+Enthusiast+🚀;Always+Learning+New+Things+⚡" />
 
-- <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/2c0eef4b-7b75-42bd-9722-4bea97a2d532" width="35">&nbsp; How to reach me **om445552@gmail.com**
+</div>
 
-<h3 align="left"><img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="45">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/omprakash777" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="omprakash777" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/omprakash777" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="omprakash777" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/@omprakash777" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@omprakash777" height="30" width="40" /></a>
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=omprakash-777&style=for-the-badge&color=7c3aed"/>
+  <img src="https://img.shields.io/github/followers/omprakash-777?style=for-the-badge&color=06b6d4&logo=github"/>
+  <img src="https://img.shields.io/github/stars/omprakash-777?style=for-the-badge&color=f59e0b&logo=github"/>
+</div>
+
+---
+
+<img align="right" alt="Coding" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+
+## 🚀 About Me
+
+```cpp
+class OmPrakash {
+
+    String role = "Web Developer";
+
+    String learning = "React & DSA";
+
+    String languages = "Java & C++";
+
+};
+```
+
+- 🌱 Currently learning **React & DSA**
+- 💡 Interested in **Web Development**
+- 📚 Solving DSA problems consistently
+
+<br/>
+
+---
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/omprakash777"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:om445552@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
-<h3 align="left">Languages <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/42077049-1939-493e-9a19-47ca5db36643" width="35">&nbsp; and Tools <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/fa83eeb9-f4e2-4d85-93f0-688af11babf8" width="35">&nbsp; :</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=omprakash-777&show_icons=true&locale=en&layout=compact" alt="omprakash-777" /></p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=omprakash-777&show_icons=true&locale=en" alt="omprakash-777" /></p>
+## 🛠️ Tech Stack
 
-<!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=omprakash-777&" alt="omprakash-777" /></p> -->
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,cpp,javascript,react,html,css,python,git,github,vscode" />
+
+</div>
+
+---
+
+## 💻 Coding Profiles
+
+<div align="center">
+
+| Platform | Username |
+|----------|----------|
+| 🟡 LeetCode | `omprakash-777` |
+| 🟤 CodeChef | `omprakash777` |
+| 🔵 HackerRank | `omprakash777` |
+
+</div>
+
+---
+
+## 🌟 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/omprakash-777/FriendLoop">
+  <img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=omprakash-777&repo=FriendLoop&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7&text_color=ffffff" />
+</a>
+
+<a href="https://github.com/omprakash-777/Text2Vision">
+  <img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=omprakash-777&repo=Text2Vision&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=F59E0B&text_color=ffffff" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=omprakash-777&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=omprakash-777&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<div align="center">
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omprakash-777&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=omprakash-777&theme=tokyonight&no-frame=true&row=1&column=7" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=omprakash-777&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🚀 Code • Learn • Build 🚀
+
+<img src="https://user-images.githubusercontent.com/74038190/216656986-ef15c8e5-1d7f-4c9d-b6d3-27d0db1f2fd5.gif" width="170">
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00DBDE&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
+
+</div>
