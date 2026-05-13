@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Web+Developer+💻;Cpp+%26+DSA+Learner+☕;Open+Source+Enthusiast+🚀;Always+Learning+New+Things+⚡" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Web+Developer+💻;CPP+%26+DSA+Learner+☕;Problem+Solver🧠;Always+Learning+New+Things+⚡" />
 
 </div>
 
@@ -55,7 +55,6 @@ class OmPrakash {
   <a href="https://linkedin.com/in/omprakash777"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:om445552@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
-
 <br/>
 
 ## 🛠️ Tech Stack
@@ -102,15 +101,7 @@ class OmPrakash {
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=omprakash-777&show_icons=true&theme=tokyonight&hide_border=true" />
-
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=omprakash-777&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omprakash-777&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
